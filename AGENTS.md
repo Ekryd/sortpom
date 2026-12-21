@@ -20,8 +20,6 @@ Always run `mvn fmt:format` before committing, or let it run as part of the buil
 
 Integration tests live in `maven-plugin/src/it/` and are executed via `maven-invoker-plugin` during `verify`.
 
-Work on a branch and open a pull request; don't commit to `master` directly.
-
 ## Java Version
 
 - Current target: **Java 17** (`maven.compiler.release=17`)
